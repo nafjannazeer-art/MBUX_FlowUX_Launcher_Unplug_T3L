@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mbux_bg_dark">#030509</color>
+    <color name="mbux_surface">#CC0C1422</color>
+    <color name="mbux_surface_solid">#0A101C</color>
+    <color name="mbux_accent">#00A8FF</color>
+    <color name="mbux_accent_glow">#4D00A8FF</color>
+    <color name="mbux_white">#F4F7FC</color>
+    <color name="mbux_silver">#C2CCDA</color>
+    <color name="mbux_muted">#7D8A9E</color>
+    <color name="mbux_divider">#26FFFFFF</color>
+</resources>

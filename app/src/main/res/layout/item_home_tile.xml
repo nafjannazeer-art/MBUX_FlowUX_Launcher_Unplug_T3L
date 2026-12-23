@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tileCardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="156dp"
+    android:layout_margin="10dp"
+    android:background="@drawable/bg_tile_card"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivTileIcon"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:src="@drawable/ic_music" />
+
+    <TextView
+        android:id="@+id/tvTileTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:letterSpacing="0.06"
+        android:text="MUSIC"
+        android:textColor="@color/mbux_white"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvTileSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="MBUX Media"
+        android:textColor="@color/mbux_muted"
+        android:textSize="11sp" />
+
+</LinearLayout>
